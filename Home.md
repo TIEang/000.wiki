@@ -3,4 +3,4 @@ Welcome to the 000 wiki!
 main()
 {
 printf("Hello world");
-]
+}
